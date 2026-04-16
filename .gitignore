@@ -1,0 +1,17 @@
+# Python 캐시 파일 (필수)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 가상환경 폴더 (가장 많이 쓰는 이름들)
+venv/
+.venv/
+env/
+.env/
+
+# 운영체제 생성 파일 (맥북 사용자 필수)
+.DS_Store
+Thumbs.db
+
+# 환경변수 비밀키 (혹시 모를 보안을 위해)
+.env
